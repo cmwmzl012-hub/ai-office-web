@@ -4,6 +4,6 @@
  * 비밀값(RELAY_SHARED_KEY 등)은 절대 이 파일에 넣지 않습니다.
  */
 window.AI_OFFICE_CONFIG = {
-  GOOGLE_CLIENT_ID: "YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com",
-  RELAY_URL: "https://YOUR-SERVICE.onrender.com",
+  GOOGLE_CLIENT_ID: "318245508438-a3srbfc66qdurm4pb08br10lqg4idkp1.apps.googleusercontent.com",
+  RELAY_URL: "https://ai-office-relay-rjg0.onrender.com",
 };
